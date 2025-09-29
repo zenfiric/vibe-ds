@@ -1,0 +1,8 @@
+﻿{
+  "color": {
+    "bg": { "base": { "value": "hsl(0 0% 100%)" } },
+    "fg": { "base": { "value": "hsl(222.2 84% 4.9%)" } },
+    "primary": { "base": { "value": "hsl(221.2 83% 53.3%)" } }
+  },
+  "radius": { "md": { "value": "0.5rem" } }
+}
